@@ -29,3 +29,7 @@ Buttons	    UP → G1	DOWN → G2	LEFT → 4	RIGHT → 5 OK/SELECT → G6
 
 [README.md](https://github.com/user-attachments/files/32061541/README.md)
 # SoapFirmware
+
+# OUR PCB!!!
+
+https://kommodo.ai/i/8oxS8ju4Tc2YvXIxIxTn
