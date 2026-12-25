@@ -5,8 +5,6 @@ Soap Firmware - The most simple ESP32 tool with FULL customization.
 
 ## Demo
 
-Insert gif or link to demo
-
 
 ![Logo](https://www.image2url.com/r2/default/gifs/1789047992348-c998ca73-df71-4d10-84ee-9f3762037f1c.gif)
 
@@ -32,4 +30,4 @@ Buttons	    UP → G1	DOWN → G2	LEFT → 4	RIGHT → 5 OK/SELECT → G6
 
 # OUR PCB!!!
 
-https://kommodo.ai/i/8oxS8ju4Tc2YvXIxIxTn
+![image](https://www.image2url.com/r2/default/images/1798234073014-30aff8ec-212f-4166-b6fc-86a5b1969a11.png)
